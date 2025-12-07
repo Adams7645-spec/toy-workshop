@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.boardHolder {
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    width: fit-content;
+}
+
+.cardBoard {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+}
+
+.card {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 5px;
+}
+
+.cardItem {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    flex-grow: unset;
+    padding: 5px;
+}
+
+.bordered {
+    border-color: black;
+    border-style: solid;
+}
