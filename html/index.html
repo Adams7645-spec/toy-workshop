@@ -5,66 +5,119 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Toy workshop</title>
     <link rel="stylesheet" href="/css/styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/filespace/images/logo/logo800px.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-
+    <!-- Navigation -->
+    <header class="section-fit">
+        <nav class="header-container container-border">
+            <nav class="nav-content">
+                <a href="index.html" class="nav-btn">Главная</a>
+                <a href="shop.html" class="nav-btn">Магазин</a>
+                <a href="feedback.html" class="nav-btn">Отзывы</a>
+                <a href="about.html" class="nav-btn">О нас</a>
+            </nav>
+        </nav>
     </header>
 
-    <div class="container">
-        <h1>Авторские вязаные игрушки, созданные с любовью</h1>
-        <label>Хочешь себе такого же?</label>
-        <button>Смотреть каталог</button>
-        <button>Узнать о нас</button>
-    </div>
-
-    <div class="container boardHolder bordered">
-        <h2>Наши новые игрушки</h2>
-        <div class="cardBoard">
-            <div class="card">
-                <div class="cardItem">
-                    <img src="/filespace/images/placeholders/placeholder100x100.svg">
-                    <label>Игрушка Черепашка</label>
-                    <button>О товаре</button>
-                </div>
-                <div class="cardItem">
-                    <img src="/filespace/images/placeholders/placeholder100x100.svg">
-                    <label>Игрушка Жужа</label>
-                    <button>О товаре</button>
-                </div>
-                <div class="cardItem">
-                    <img src="/filespace/images/placeholders/placeholder100x100.svg">
-                    <label>Игрушка Мушка</label>
-                    <button>О товаре</button>
+    <!-- Main shell for page shape -->
+    <main>
+        <!-- Hero-banner -->
+        <div class="hero-banner container-border">
+            <div class="hero-content flex-section-container flex-section-container--column">
+                <h1>Авторские вязаные игрушки</h1>
+                <h2>Хочешь себе такого же?</h2>
+                <div class="flex-section-container--row">
+                    <a href="shop.html" class="std-btn">Смотреть каталог</a>
+                    <a href="about.html" class="std-btn">Узнать о нас</a>
                 </div>
             </div>
-        </div> 
-    </div>
+        </div>
 
-    <div class="container">
-        <h2>Почему выбирают нас</h2>
-        <ul>
-            <li>
-                <label>100% ручная работа</label>
-                <img src="/filespace/images/placeholders/placeholder100x100.svg" 
-                    alt="MadeByHandsWithLove">
+        <!-- New toy's -->
+        <div class="new-toys-container container-border">
+            <div class="flex-section-container flex-section-container--column">
+                <h2 class="container-title">Наши новые игрушки</h2>
+                <div class="flex-section-container flex-cardholder">
+                    <div class="flex-card">
+                        <img class="card-image" src="/filespace/images/newToys/snake1.webp">
+                        <h3>Лазуритовая змея</h3>
+                        <a href="shop.html" class="std-btn">О товаре</a>
+                    </div>
+                    <div class="flex-card">
+                        <img class="card-image" src="/filespace/images/newToys/snake2.webp">
+                        <h3>Рубиновая змея</h3>
+                        <a href="shop.html" class="std-btn">О товаре</a>
+                    </div>
+                    <div class="flex-card">
+                        <img class="card-image" src="/filespace/images/newToys/snake3.webp">
+                        <h3>Розовая змея</h3>
+                        <a href="shop.html" class="std-btn">О товаре</a>
+                    </div>
+                    <div class="flex-card">
+                        <img class="card-image" src="/filespace/images/newToys/snake4.webp">
+                        <h3>Изумрудная змея</h3>
+                        <a href="shop.html" class="std-btn">О товаре</a>
+                    </div>
+                </div>
+            </div> 
+        </div>
+
+        <!-- Features -->
+        <div class="features-container container-border">
+            <div class="flex-section-container flex-section-container--column">
+                <h2 class="container-title">Почему выбирают нас</h2>
+                <ul class="list">
+                    <li class="list-item list-item--center_align">
+                        <img class="item-image" src="/filespace/images/feature-icons/hand-made.png" 
+                            alt="MadeByHandsWithLove">
+                        <h3>100% ручная работа</h3>
+                    </li>
+                    <li class="list-item list-item--center_align">
+                        <img class="item-image" src="/filespace/images/feature-icons/check.png" 
+                            alt="SafeMaterials">
+                        <h3>Гипоаллергенная пряжа</h3>
+                    </li>
+                    <li class="list-item list-item--center_align">
+                        <img class="item-image" src="/filespace/images/feature-icons/teddy-bear.png" 
+                            alt="DesignForU">
+                        <h3>Оригинальный дизайн</h3>
+                    </li>
+                    <li class="list-item list-item--center_align">
+                        <img class="item-image" src="/filespace/images/feature-icons/no-preservatives.png" 
+                            alt="SafeMaterials">
+                        <h3>Безопасные материалы</h3>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="flex-section-container--align-left flex-section-container--column">
+            <img class="item-image" src="/filespace/images/logo/logo.webp" 
+                            alt="logo">
+            <p>Для коммерческих запросов: samplemail@duck.com</p>
+        </div>
+        <ul class="list">
+            <li class="list-item">
+                <h3>Страницы</h3>
+                <a href="index.html" class="footer-link">Главная</a>
+                <a href="shop.html" class="footer-link">Магазин</a>
+                <a href="feedback.html" class="footer-link">Отзывы</a>
+                <a href="about.html" class="footer-link">О нас</a>
             </li>
-            <li>
-                <label>Гипоаллергенная пряжа</label>
-                <img src="/filespace/images/placeholders/placeholder100x100.svg" 
-                    alt="SafeMaterials">
-            </li>
-            <li>
-                <label>Оригинальный дизайн</label>
-                <img src="/filespace/images/placeholders/placeholder100x100.svg" 
-                    alt="DesignForU">
-            </li>
-            <li>
-                <label>Безопасные материалы</label>
-                <img src="/filespace/images/placeholders/placeholder100x100.svg" 
-                    alt="<SafeMaterials>">
+            <li class="list-item">
+                <h3>Ссылки</h3>
+                <a href="https://vk.com/nightcorelover" class="footer-link">VK</a>
+                <a href="https://www.avito.ru/brands/f4419ee97e04207a7f389df78b72f99c/all/tovary_dlya_detey_i_igrushki?gdlkerfdnwq=101&page_from=from_item_card&iid=7665365250&sellerId=a9ad04fa56c78f960f5199ff622769aa" 
+                    class="footer-link">Avito</a>
+                <a href="https://t.me/FallrainFanboy" class="footer-link">Telegram</a>
             </li>
         </ul>
-    </div>
+    </footer>
 </body>
 </html>
